@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/tunEmvegnomb/clone_instagram/wiki">HOME</a></h1>
 <h1>✍ Planning</h1>
 <ul>
-    <li><a href="">⌨ Planning Doc</a></li>
+    <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%E2%8C%A8-Planning-Doc">⌨ Planning Doc</a></li>
     <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%8E%A8-Wire-Frame">🎨 Wire Frame</a></li>
 </ul>
 <h1>🚩 Process</h1>

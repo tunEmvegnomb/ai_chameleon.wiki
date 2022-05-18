@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/tunEmvegnomb/clone_instagram/wiki">HOME</a></h1>
+<h1><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki">HOME</a></h1>
 <h1>✍ Planning</h1>
 <ul>
     <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%E2%8C%A8-Planning-Doc">⌨ Planning Doc</a></li>

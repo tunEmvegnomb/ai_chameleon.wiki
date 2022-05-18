@@ -13,5 +13,5 @@
 <h1>🙌 Ground Rule</h1>
 <ul>
     <li><a href ="">💻 Hard Skills</a></li>
-    <li><a href ="">🙌 Soft Skills</a></li>
+    <li><a href ="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%99%8C-Soft-Skills">🙌 Soft Skills</a></li>
 </ul>

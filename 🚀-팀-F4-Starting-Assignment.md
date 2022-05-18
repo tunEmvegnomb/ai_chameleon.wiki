@@ -56,3 +56,26 @@
 
 3. 랭킹페이지
 - 대시보드 형식
+
+
+역할분담
+
+코드컨벤션
+스네이크방식
+예시. image_upload
+
+일정관리
+
+그라운드 룰
+-일정을 잡고, 하루에 해야할 일과를 설정하고 먼저 끝난사람은 덜 끝난 팀원에게 붙기!
+
+하드 스킬
+- 파이썬, 플라스크, 몽고디비, 로보 3T, github, Visual Studio Code, AWS EC2, HTML, CSS, Javascript, Jquery
+
+브랜치 전략 
+- 기능브랜치
+- main <- merge branch. 여기에서 작업하지 않음
+
+브랜치 예시
+1. f-mainpage 프론트엔드-메인페이지
+2. b-login 백엔드-기능API 

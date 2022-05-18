@@ -64,6 +64,12 @@
 스네이크방식
 예시. image_upload
 
+-->핵심적인 부분, 그리고 중요 요소에 대한 단어만 일치 시키고 진행
+
+핵심적인 부분) navbar=>nav, main body=>body  footer=>ft
+중요 요소) button=>btn modal=>mdl 
+=>nav_1st_btn :네비바에 있는 첫번째 버튼
+
 일정관리
 
 그라운드 룰

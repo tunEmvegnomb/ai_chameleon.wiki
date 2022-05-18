@@ -2,7 +2,7 @@
 <h1>✍ Planning</h1>
 <ul>
     <li><a href="">⌨ Planning Doc</a></li>
-    <li><a href="">🎨 Wire Frame</a></li>
+    <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%8E%A8-Wire-Frame">🎨 Wire Frame</a></li>
 </ul>
 <h1>🚩 Process</h1>
 <ul>

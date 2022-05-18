@@ -1,1 +1,2 @@
-123
+- 파이썬, 플라스크, html, css, vanilla JS, mongoDB
+- Robo 3T, Github, Visual Studio Code, AWS EC2

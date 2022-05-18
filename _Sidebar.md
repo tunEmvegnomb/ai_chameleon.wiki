@@ -6,7 +6,7 @@
 </ul>
 <h1>🚩 Process</h1>
 <ul>
-    <li><a href="">📜 Team in Progress Note</a></li>
+    <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%93%9C-Team-in-Progress-Note">📜 Team in Progress Note</a></li>
     <li><a href="">🕵️‍♀️ Member Role</a></li>
 </ul>
 

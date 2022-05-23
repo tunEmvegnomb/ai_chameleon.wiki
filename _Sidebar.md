@@ -3,8 +3,8 @@
 <ul>
     <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%E2%8C%A8-Planning-Doc">⌨ Planning Doc</a></li>
     <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%8E%A8-Wire-Frame">🎨 Wire Frame</a></li>
-    <li><a href="">🎞 ERD</a></li>
-    <li><a href="">🏃‍♂️ Flow</a></li>
+    <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%8E%9E-ERD">🎞 ERD</a></li>
+    <li><a href="">🏃‍♂️ API Flow</a></li>
 </ul>
 <h1>🚩 Process</h1>
 <ul>

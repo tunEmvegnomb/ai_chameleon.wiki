@@ -2,8 +2,10 @@
 
 ## 머신러닝
 
-1. 세그멘테이션
-![f4projectimage2](https://user-images.githubusercontent.com/97969957/170155767-d0908214-1d95-48d6-8682-811e73e1117f.jpg)
+1. 세그멘테이션  
+
+
+![f4projectimage2](https://user-images.githubusercontent.com/97969957/170155767-d0908214-1d95-48d6-8682-811e73e1117f.jpg)  
 
 ![20220525090016](https://user-images.githubusercontent.com/97969957/170155754-cf0bc4c9-4382-4100-9e9a-061aee73d336.gif)
 
@@ -12,7 +14,11 @@
 
 
 2. 감정인식모델
+
     - 얼굴을 인식해 감정을 분류
+
+    - 감정 값을 받아와 거기에 맞는 음악 재생
+
     - tensorflow.keras Sequential 모델 사용
 
 ## 프론트엔드 백엔드 분리

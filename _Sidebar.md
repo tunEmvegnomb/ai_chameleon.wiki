@@ -10,7 +10,7 @@
 <ul>
     <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%93%9C-Team-in-Progress-Note">📜 Team in Progress Note</a></li>
     <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%95%B5%EF%B8%8F%E2%80%8D%E2%99%80%EF%B8%8F-Member-Role">🕵️‍♀️ Member Role</a></li>
-    <li><a href="">🎢 Project Review</a></li>
+    <li><a href="https://github.com/tunEmvegnomb/ai_chameleon/wiki/%F0%9F%8E%A2-Project-Review">🎢 Project Review</a></li>
 </ul>
 
 <h1>🙌 Ground Rule</h1>

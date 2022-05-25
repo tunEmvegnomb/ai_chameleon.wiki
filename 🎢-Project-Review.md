@@ -13,7 +13,11 @@
     - Pytorch 모델 사용
 
 
-2. 감정인식모델
+2. 감정인식모델  
+
+![smile](https://user-images.githubusercontent.com/97969957/170155941-505e370f-72ff-4832-be5c-2fc7745bead3.jpeg)
+
+
 
     - 얼굴을 인식해 감정을 분류
 

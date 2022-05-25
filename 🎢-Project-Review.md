@@ -15,6 +15,9 @@
 
 ![Board · teamF4 - Chrome 2022-05-25 오전 10_27_02](https://user-images.githubusercontent.com/97969957/170159013-9e603c05-f8ca-4cdc-a5f1-758568f1650e.png)
 
+![팀 F4 2022-05-25 오전 10_48_50](https://user-images.githubusercontent.com/97969957/170161954-62261dd6-0b04-4579-ae9c-730074973c71.png)
+
+
 VER.1.0 을 최대한 기한 내에 시연이 가능한 만큼만 설정하고, 일찍 끝낸다면 추가로 만들자!
 
 ### VER.1.0

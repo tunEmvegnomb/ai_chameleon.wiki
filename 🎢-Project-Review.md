@@ -1,8 +1,8 @@
-# 기술
+# 📜 프로젝트 기술
 
-## 머신러닝
+## 🎯 머신러닝
 
-1. 세그멘테이션  
+### 👨‍💻 Segmentation
 
 
 ![f4projectimage2](https://user-images.githubusercontent.com/97969957/170155767-d0908214-1d95-48d6-8682-811e73e1117f.jpg)  
@@ -13,7 +13,7 @@
     - Pytorch 모델 사용
 
 
-2. 감정인식모델  
+### 👨‍💻 Emotion Recognition
 
 ![smile](https://user-images.githubusercontent.com/97969957/170155941-505e370f-72ff-4832-be5c-2fc7745bead3.jpeg)
 
@@ -25,26 +25,28 @@
 
     - tensorflow.keras Sequential 모델 사용
 
-## 프론트엔드 백엔드 분리
+## 🎯 프론트엔드 백엔드 분리
 
-1. 프론트엔드
+### 🤹‍♀️ 프론트엔드
 
 ![maxresdefault](https://user-images.githubusercontent.com/97969957/170156133-e355f307-5764-49bc-83fa-98a981e02552.jpg)
 
     - Visual Studio Code - Live Server 사용
-2. 백엔드
+
+
+### 🤹‍♀️ 백엔드
 
 ![1200px-Flask_logo svg](https://user-images.githubusercontent.com/97969957/170156153-3b912cc8-1361-45c7-bc61-94885976d248.png)
 
     - Python Flask Server
 
-## 바닐라 자바스크립트
+## 🎯 바닐라 자바스크립트
 
 기존에 사용하던 제이쿼리에서 바닐라 자바스크립트를 사용하여 AJAX 요청
 
 async function, fetch api 사용
 
-# 프로젝트 챌린지
+# 📜 프로젝트 챌린지
 
 프로젝트를 하면서 팀이 어렵게 느꼈던 점!
 
@@ -52,12 +54,9 @@ async function, fetch api 사용
 2. 머신러닝에 대한 기본적인 이해 및 적용 - 모델 학습, 로드해서 프로젝트에 적용
 3. 
 
-# 프로젝트 성과
+# 📜 프로젝트 성과
 
 1. 애자일 프로세스를 적용한 팀 프로젝트 진행!
 2. 팀원 전원이 여러 파트를 참여하며 이해할 수 있도록 노력한 서포팅 시스템
 3. 적극적으로 
 
-## 애자일 프로세스 성공적
-
-1.1까지 만들어보기!!

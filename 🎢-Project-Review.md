@@ -3,10 +3,11 @@
 ## 🎯 필수기능 파악
 발제문을 보면서 기획 -> 목업 -> ERD -> 플로우 -> 코딩
 
-<img width="841" alt="169921039-d9cf4720-c463-43a5-9380-cc852ce330d1" src="https://user-images.githubusercontent.com/97969957/170
-<img width="392" alt="169921293-0ea2eed2-9fce-44a9-b845-6c3e773557ee" src="https://user-images.githubusercontent.com/97969957/170158805-42f28a40-c655-45de-b468-001a498ebb70.png">
-158802-83210889-cb08-40a0-bff4-d90d8d4628bb.png">
-<img width="441" alt="169921369-1d9366d1-ac39-4aa6-b1f1-e10a1a8ae323" src="https://user-images.githubusercontent.com/97969957/170158811-b92393cb-27ca-4967-bf57-2385a3ef7d59.png">
+<img width="841" alt="169921039-d9cf4720-c463-43a5-9380-cc852ce330d1" src="https://user-images.githubusercontent.com/97969957/170158850-6a83694a-b3d4-4d48-842f-d4f0e02a017b.png">
+
+<img width="392" alt="169921293-0ea2eed2-9fce-44a9-b845-6c3e773557ee" src="https://user-images.githubusercontent.com/97969957/170158857-09b4611c-1b54-4d4f-81b4-a24c9d242dd3.png">
+
+<img width="441" alt="169921369-1d9366d1-ac39-4aa6-b1f1-e10a1a8ae323" src="https://user-images.githubusercontent.com/97969957/170158862-c9b24a1a-febe-4321-98d7-19e8c902687b.png">
 
 
 
